@@ -18,6 +18,6 @@ DONE:
 * Datamodel
 * CSV Upload
 * API:
-** ListElections()
-** GetElection(key)
-** GetRegions(key)
+  + ListElections()
+  + GetElection(key)
+  + GetRegions(key)
